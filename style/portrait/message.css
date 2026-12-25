@@ -1,0 +1,28 @@
+@view-transition {
+  navigation: auto;
+}
+
+header img {
+    height: 2.6em;
+    margin-bottom: 0;
+}
+
+#letter {
+    padding: 16px 24px;
+    view-transition-name: message;
+}
+
+#letter p {
+    font-size: 1em;
+    color: rgba(255, 255, 255, .87);
+    text-indent: 1.2em;
+    margin: 0 0 12px 0;
+    text-align: justify;
+}
+
+#chloe_anim {
+    height: 1.6em;
+    opacity: .87;
+    position: relative;
+    top: 5px;
+}

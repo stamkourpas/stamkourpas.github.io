@@ -12,18 +12,24 @@
     <title>anniversaryy</title>
     <link rel="icon" type="image/x-icon" href="assets/img/blue-heart.png">
 
+    <link href="style/global.css" type="text/css" rel="stylesheet" />
     <link href="style/landscape/index.css" media="screen and (orientation: landscape)" type="text/css" rel="stylesheet" />
     <link href="style/portrait/index.css" media="screen and (orientation: portrait)" type="text/css" rel="stylesheet" />
 </head>
 
 <body>
-    <header>
-        <h1></h1>
+    <header id="header">
+        <img src="assets/graphics/home.png">
+        <p>home, u know.... like OUR home :3</p>
     </header>
 
-    <div id="letter">
+    <div id="timer" class="card">
+        <p>Αποκλείεται να έχω ξοδέψει ήδη <span id="time">τόσο καιρό</span> με την πιο όμορφη κοπέλα στον κόσμο...</p>
+    </div>
+
+    <div id="letter" class="card">
         <div id="cover"></div>
-        <p>Αγαπημένη μου <img id="chloe_anim" src="assets/img/chloe_gr_alt.gif">,
+        <p>Αγαπημένη μου <img id="chloe_anim" src="assets/graphics/chloe_gr_alt.gif">,
         <p>Υπολογίζω ότι μέχρι το τέλος της ζωής μου δε θα έχω καταφέρει να σου εκφράσω
             τη σημασία που είχε ο τελευταίος ένας χρόνος για μένα. Ιδιαίτερα εφόσον
             ευελπιστώ ότι με τη χάρη τού Θεού θα ζήσω αμέτρητα ακόμα χρόνια μαζί σου
@@ -39,9 +45,16 @@
             Σε αγαπώ όσο δε φαντάζεσαι.</p>
         <p>Το νυσταγμένο χαμόγελό σου είναι η αγαπημένη μου εικόνα πριν κοιμηθώ και το
             μουτζουρωμένο σου μέικαπ η αγαπημένη μου εικόνα όταν ξυπνήσω.</p>
-        <a id="more">ΔΙΑΒΑΣΕ »</a>
+        <a id="more">CLICK TO READ</a>
     </div>
 
+    <div id="photos" class="card">
+        <img src="assets/img/pic_us_mall.jpg">
+        <img src="assets/img/pic_us_cinema.jpg">
+        <img src="assets/img/pic_us_rainbow.jpg">
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.10/hammer.min.js"></script>
     <script src="scripts/index.js"></script>
 </body>
 

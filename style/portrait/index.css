@@ -1,44 +1,40 @@
-body {
-    margin: 0;
-    background-color: #121212;
-    color: rgba(255, 255, 255, .87);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 1.2em;
-}
-
-header {
-    position: relative;
-    margin: 10px;
-    z-index: 0;
+@view-transition {
+    navigation: auto;
 }
 
 a {
     font-style: none;
-    color:lightblue;
+    color: lightblue;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, .05);
+    border-radius: 32px;
+    border: 1px solid rgba(255, 255, 255, .15);
+    padding: 16px 24px;
+    margin: 64px auto;
+    box-shadow: 0px 12px 16px 16px rgba(0, 0, 0, .15);
+    width: 65svw;
+    height: 65svw;
+    position: relative;
+    box-sizing: border-box;
+}
+
+:nth-child(1 of .card) {
+    margin-top: 32px;
 }
 
 #letter {
-    background-color: rgba(255, 255, 255, .05);
-    border-radius: 32px;
-    border: 1px solid rgba(255, 255, 255, 0);
-    padding: 16px 24px;
-    margin: auto;
-    box-shadow: 0px 12px 16px 16px rgba(0, 0, 0, .15);
-    max-width: 1000px;
-    width: calc(85svw - 48px);
-    max-height: calc(85svw - 48px);
     overflow: hidden;
-    position: relative;
-    transition: all 300ms ease;
+    view-transition-name: message;
 }
 
 #letter p {
-    font-size: 1em;
+    font-size: 0.8em;
     color: rgba(255, 255, 255, .6);
     text-indent: 1.2em;
     margin: 0 0 12px 0;
     text-align: justify;
-    transition: all 300ms ease;
 }
 
 #cover {
@@ -47,17 +43,14 @@ a {
     z-index: 1;
     inset: 0;
     border-radius: inherit;
-    transition: all 300ms ease;
 }
 
 #more {
     position: absolute;
-    font-size: 1.4em;
-    letter-spacing: .08em;
+    font-size: 1.3em;
     right: 1.2em;
-    bottom: .8em;
+    bottom: .6em;
     z-index: 2;
-    transition: all 300ms ease;
 }
 
 #chloe_anim {
@@ -65,27 +58,41 @@ a {
     opacity: .6;
     position: relative;
     top: 5px;
+}
+
+#photos {
+    padding: 0;
+    border: none;
+    box-shadow: none;
+}
+
+#photos img {
+    position: absolute;
+    box-sizing: border-box;
+    width: 65svw;
+    border-radius: inherit;
+    border: 1px solid rgba(255, 255, 255, .5);
+    box-shadow: 0px 12px 16px 16px rgba(0, 0, 0, .15);
     transition: all 300ms ease;
 }
 
-#letter.full {
-    max-height: 150svh;
-    border: 1px solid rgba(255, 255, 255, .1);
+#photos img:nth-child(2) {
+    filter: brightness(.5);
+    transform: rotate(5deg) translate(5px, 5px);
+    transform-origin: bottom left;
 }
 
-#letter.full p {
+#photos img:nth-child(1) {
+    filter: brightness(.1);
+    transform: rotate(10deg) translate(10px, 10px);
+    transform-origin: bottom left;
+}
+
+#timer {
+    overflow: hidden;
+}
+
+#timer p {
     font-size: 1.2em;
-    color: rgba(255, 255, 255, .87);
-}
-
-#letter.full #cover {
-    display: none;
-}
-
-#letter.full #more {
-    display: none;
-}
-
-#letter.full #chloe_anim {
-    opacity: .87;
+    margin: 2svw;
 }
